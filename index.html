@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulatore Bolletta Mensile – NWG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Simulatore Bolletta Mensile – NWG</h1>
+
+<div class="section">
+    <h2>Quota per consumi</h2>
+
+    <label>Consumo mensile (kWh):</label>
+    <input id="consumo">
+
+    <label>PUN ufficiale:</label>
+    <select id="punUfficiale"></select>
+
+    <label>PUN mese (€/kWh):</label>
+    <input id="punMese">
+
+    <label>PUN + Spread (€/kWh):</label>
+    <input id="punSpread" readonly>
+
+    <label>Spesa energia (€):</label>
+    <input id="spesaEnergia" readonly>
+
+    <label>Spesa rete + oneri (€):</label>
+    <input id="spesaRete" readonly>
+</div>
+
+<div class="section">
+    <h2>Quota fissa</h2>
+
+    <label>Di cui vendita (€/mese):</label>
+    <input id="vendita" value="11.60">
+
+    <label>Oneri generali (€/mese):</label>
+    <input id="oneriGenerali" value="1.92">
+
+    <label>Potenza contatore (kW):</label>
+    <input id="potenzaContatore">
+
+    <label>Output potenza contatore (€):</label>
+    <input id="potenzaOutput" readonly>
+</div>
+
+<div class="section">
+    <h2>Segnalazioni</h2>
+
+    <label>Numero segnalazioni:</label>
+    <select id="segnalazioni"></select>
+
+    <label>Sconto segnalazioni (€):</label>
+    <input id="sconto" readonly>
+</div>
+
+<div class="section">
+    <h2>Accise e IVA</h2>
+
+    <label>Accise (€/mese):</label>
+    <input id="accise" value="0.022">
+
+    <label>IVA (€/mese):</label>
+    <input id="iva" readonly>
+</div>
+
+<button id="calcola">Calcola Bolletta</button>
+<button id="cancella">Cancella Bolletta</button>
+
+<h2 id="output"></h2>
+
+<script src="script.js"></script>
+</body>
+</html>
